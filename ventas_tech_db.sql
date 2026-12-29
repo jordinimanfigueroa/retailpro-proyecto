@@ -15,7 +15,7 @@ DROP TABLE IF EXISTS categorias;
 
 -- SECCIÓN 2: CREATE TABLES --
 
--- Tabla vategorias --
+-- Tabla categorias --
 CREATE TABLE categorias (
   id_categoria INT PRIMARY KEY,
   nombre_categoria VARCHAR(50) NOT NULL,
